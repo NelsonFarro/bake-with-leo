@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand Palette */
+  --cream: #FAF6EF;
+  --cream-dark: #F0E9DC;
+  --chocolate: #2C1A0E;
+  --chocolate-mid: #5C3D2E;
+  --gold: #C9A84C;
+  --gold-light: #E8C97A;
+  --rose: #D4907A;
+  --rose-light: #EDB8A6;
+  --white: #FFFFFF;
+
+  /* Theme mappings */
+  --background: var(--cream);
+  --foreground: var(--chocolate);
+
+  /* Animation Eases */
+  --ease-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-cream-dark: var(--cream-dark);
+  --color-chocolate: var(--chocolate);
+  --color-chocolate-mid: var(--chocolate-mid);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-rose: var(--rose);
+  --color-rose-light: var(--rose-light);
+
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-dmsans);
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--chocolate);
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar for premium look */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--chocolate-mid);
+  border: 2px solid var(--cream);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}
+
+/* Subtle background grain texture */
+.grain-bg {
+  position: relative;
+}
+
+.grain-bg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.04;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  z-index: 1;
+}
+
