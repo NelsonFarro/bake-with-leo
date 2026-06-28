@@ -132,12 +132,12 @@ export default function Masterpiece() {
         
         {/* Left: Contact Form / Order Request */}
         <div className="lg:col-span-7 flex flex-col items-start w-full">
-          <span className="text-gold font-serif text-sm font-semibold tracking-widest uppercase mb-2">
+          <span className="text-[11px] font-mono tracking-[0.22em] text-gold uppercase mb-2">
             Order Form
           </span>
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-chocolate mb-4 leading-tight">
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-chocolate mb-4 leading-[1.1] tracking-tighter">
             Ready for a slice of magic?<br />
-            <span className="text-gold italic">Let's design and bake your dream cake.</span>
+            <span className="text-gold italic pb-1 block">Let's design and bake your dream cake.</span>
           </h2>
           <p className="font-sans text-chocolate/70 text-sm font-light leading-relaxed mb-8 max-w-xl">
             Fill out the details of your occasion below. Leo will review your design requests and get back to you with custom styling concepts and pricing quotes within 24 hours.

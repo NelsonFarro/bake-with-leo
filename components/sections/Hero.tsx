@@ -128,13 +128,13 @@ export default function Hero() {
             transition={{ duration: 0.8 }}
             className="flex flex-col gap-6"
           >
-            <span className="text-gold font-serif text-sm font-semibold tracking-widest uppercase">
+            <span className="text-[11px] font-mono tracking-[0.22em] text-gold uppercase">
               Bespoke Mumbai Baker
             </span>
-            <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-black text-chocolate leading-[1.1] tracking-tight">
+            <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-black text-chocolate leading-[1.05] tracking-tighter">
               Every occasion.<br />
               Every flavour.<br />
-              <span className="text-gold italic">Baked for you.</span>
+              <span className="text-gold italic pb-1 block">Baked for you.</span>
             </h1>
             <p className="font-sans text-chocolate/80 text-base sm:text-lg max-w-md font-light leading-relaxed">
               Custom-crafted cakes and desserts, hand-piped and baked fresh in Mumbai. Experience the magic from scratch.
@@ -143,13 +143,13 @@ export default function Hero() {
             <div className="flex flex-wrap gap-4 mt-2">
               <Link
                 href="#contact"
-                className="bg-chocolate hover:bg-chocolate-mid text-cream font-semibold px-8 py-3.5 rounded-full border border-chocolate hover:border-chocolate-mid shadow-md transition-all duration-300 hover:scale-105"
+                className="bg-chocolate hover:bg-chocolate-mid text-cream font-semibold px-8 py-3.5 rounded-full border border-chocolate hover:border-chocolate-mid shadow-md transition-all duration-300 hover:scale-[1.03] active:scale-[0.97]"
               >
                 Order Custom Cake
               </Link>
               <Link
                 href="/gallery"
-                className="bg-transparent hover:bg-cream-dark text-chocolate font-semibold px-8 py-3.5 rounded-full border border-chocolate/20 transition-all duration-300"
+                className="bg-transparent hover:bg-cream-dark text-chocolate font-semibold px-8 py-3.5 rounded-full border border-chocolate/20 transition-all duration-300 hover:scale-[1.03] active:scale-[0.97]"
               >
                 See Gallery
               </Link>

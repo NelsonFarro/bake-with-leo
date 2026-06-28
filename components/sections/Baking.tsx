@@ -34,12 +34,12 @@ export default function Baking() {
         
         {/* Left: Text Content */}
         <div className="lg:col-span-6 flex flex-col items-start text-left">
-          <span className="text-gold font-serif text-sm font-semibold tracking-widest uppercase">
+          <span className="text-[11px] font-mono tracking-[0.22em] text-gold uppercase">
             Stage 3: Baking
           </span>
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-chocolate mt-2 mb-6 leading-tight">
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-chocolate mt-2 mb-6 leading-[1.1] tracking-tighter">
             Poured with Precision,<br />
-            <span className="text-gold italic">Baked to Golden Perfection.</span>
+            <span className="text-gold italic pb-1 block">Baked to Golden Perfection.</span>
           </h2>
           <p className="font-sans text-chocolate/80 text-base sm:text-lg font-light leading-relaxed mb-6">
             We preheat our custom convection ovens to exactly 180°C. This allows the cake sponge to rise uniformly, trapping the tiny air pockets and creating a fluffy texture that melts in your mouth.

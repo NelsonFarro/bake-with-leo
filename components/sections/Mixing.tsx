@@ -157,12 +157,12 @@ export default function Mixing() {
 
         {/* Right: Text Content */}
         <div className="lg:col-span-6 flex flex-col items-start text-left order-1 lg:order-2">
-          <span className="text-gold font-serif text-sm font-semibold tracking-widest uppercase">
+          <span className="text-[11px] font-mono tracking-[0.22em] text-gold uppercase">
             Stage 2: Blending
           </span>
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-chocolate mt-2 mb-6 leading-tight">
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-chocolate mt-2 mb-6 leading-[1.1] tracking-tighter">
             Mixed with Patience,<br />
-            <span className="text-gold italic">Stirred Limitlessly.</span>
+            <span className="text-gold italic pb-1 block">Stirred Limitlessly.</span>
           </h2>
           <p className="font-sans text-chocolate/80 text-base sm:text-lg font-light leading-relaxed mb-6">
             A perfect batter has no shortcuts. Grab the spoon and stir for as long as you like. Watch the ingredients slowly blend into a rich, decadent chocolate batter.

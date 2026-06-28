@@ -253,12 +253,12 @@ export default function Frosting() {
 
         {/* Right: Text Content */}
         <div className="lg:col-span-6 flex flex-col items-start text-left order-1 lg:order-2">
-          <span className="text-gold font-serif text-sm font-semibold tracking-widest uppercase">
+          <span className="text-[11px] font-mono tracking-[0.22em] text-gold uppercase">
             Stage 4: Decorating
           </span>
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-chocolate mt-2 mb-6 leading-tight">
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-chocolate mt-2 mb-6 leading-[1.1] tracking-tighter">
             Finished by Hand,<br />
-            <span className="text-gold italic">Designed with Love.</span>
+            <span className="text-gold italic pb-1 block">Designed with Love.</span>
           </h2>
           <p className="font-sans text-chocolate/80 text-base sm:text-lg font-light leading-relaxed mb-6">
             The final touch is where the magic comes together. Select from gold, rose, or chocolate frostings, or garnish with cherries, flakes, and chips to customize Leo's signature 3-tier celebration sponge.
