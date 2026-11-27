@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <!-- Bread Loaf Outer Chocolate Crust -->
+  <path
+    d="M36 96 C20 84, 18 54, 42 40 C66 24, 154 24, 178 40 C202 54, 200 84, 184 96 L176 184 C175 196, 165 204, 153 204 L67 204 C55 204, 45 196, 44 184 Z"
+    fill="#5E2D18"
+    stroke="#3B1A0C"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <!-- Bread Loaf Cream Interior -->
+  <path
+    d="M48 93 C35 84, 34 61, 52 50 C72 38, 148 38, 168 50 C186 61, 185 84, 172 93 L165 180 C164 188, 158 193, 150 193 L70 193 C62 193, 56 188, 55 180 Z"
+    fill="#F5E6D0"
+  />
+  <!-- Chocolate Drip Accent along Top Right -->
+  <path
+    d="M84 44 C112 38, 152 40, 171 52 C183 60, 182 78, 172 86 C164 78, 157 67, 148 75 C139 83, 134 65, 124 72 C115 79, 110 61, 100 66 C92 70, 88 55, 84 44 Z"
+    fill="#5E2D18"
+  />
+
+  <!-- Cupcake on Top-Left Shoulder -->
+  <g transform="translate(52, 54) rotate(-18)">
+    <!-- Wrapper -->
+    <path d="M-20 4 L20 4 L15 28 L-15 28 Z" fill="#F29F3D" stroke="#C4741B" stroke-width="2.5" stroke-linejoin="round" />
+    <path d="M-10 5 L-8 27 M0 5 L0 27 M10 5 L8 27" stroke="#C4741B" stroke-width="2" stroke-linecap="round" />
+    <!-- Pink Frosting Swirl -->
+    <ellipse cx="0" cy="0" rx="24" ry="10" fill="#F4629B" />
+    <ellipse cx="0" cy="-9" rx="18" ry="9" fill="#FF7AB0" />
+    <ellipse cx="0" cy="-17" rx="11" ry="7" fill="#F4629B" />
+    <!-- Cherry & Stem -->
+    <path d="M0 -24 Q4 -38 14 -42" stroke="#3D7A47" stroke-width="3" stroke-linecap="round" fill="none" />
+    <circle cx="0" cy="-23" r="6.5" fill="#C9182B" />
+    <circle cx="-2" cy="-25" r="2" fill="#FF8FA3" />
+  </g>
+
+  <!-- BAKE -->
+  <text
+    x="110"
+    y="112"
+    text-anchor="middle"
+    font-family="Arial Rounded MT Bold, Nunito, DM Sans, sans-serif"
+    font-weight="900"
+    font-size="34"
+    letter-spacing="1.5"
+    fill="#5E2D18"
+    stroke="#3B1A0C"
+    stroke-width="1.5"
+  >
+    BAKE
+  </text>
+
+  <!-- WITH -->
+  <text
+    x="110"
+    y="134"
+    text-anchor="middle"
+    font-family="Arial Rounded MT Bold, Nunito, DM Sans, sans-serif"
+    font-weight="800"
+    font-size="16"
+    letter-spacing="2"
+    fill="#5E2D18"
+  >
+    WITH
+  </text>
+
+  <!-- LE -->
+  <text
+    x="84"
+    y="175"
+    text-anchor="middle"
+    font-family="Arial Rounded MT Bold, Nunito, DM Sans, sans-serif"
+    font-weight="900"
+    font-size="38"
+    letter-spacing="1"
+    fill="#5E2D18"
+    stroke="#3B1A0C"
+    stroke-width="1.5"
+  >
+    LE
+  </text>
+
+  <!-- Donut as the 'O' -->
+  <g transform="translate(136, 162)">
+    <!-- Dough -->
+    <circle cx="0" cy="0" r="21" fill="#E39D4B" stroke="#B87328" stroke-width="2" />
+    <!-- Pink Glaze -->
+    <path
+      d="M-19 -2 C-19 -14, -10 -20, 0 -20 C11 -20, 19 -13, 19 -1 C19 8, 13 17, 2 18 C-9 19, -19 10, -19 -2 Z"
+      fill="#F4629B"
+    />
+    <!-- Donut Hole -->
+    <circle cx="0" cy="0" r="7" fill="#F5E6D0" stroke="#B87328" stroke-width="1.5" />
+    <!-- Sprinkles -->
+    <rect x="-12" y="-10" width="5" height="2.2" rx="1" transform="rotate(25 -12 -10)" fill="#FFD166" />
+    <rect x="6" y="-12" width="5" height="2.2" rx="1" transform="rotate(-30 6 -12)" fill="#4EA8DE" />
+    <rect x="9" y="5" width="5" height="2.2" rx="1" transform="rotate(40 9 5)" fill="#80ED99" />
+    <rect x="-11" y="7" width="5" height="2.2" rx="1" transform="rotate(-20 -11 7)" fill="#FFFFFF" />
+  </g>
+</svg>
