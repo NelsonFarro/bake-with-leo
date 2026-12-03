@@ -325,8 +325,9 @@ export default function ArtisanCakeScene({
       }
     };
 
+    const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
     const loader = new GLTFLoader();
-    loader.load("/models/artisan-atelier.glb", (gltf) => {
+    loader.load(`${basePath}/models/artisan-atelier.glb`, (gltf) => {
       const model = gltf.scene;
       model.traverse((child) => {
         if ((child as THREE.Mesh).isMesh) {

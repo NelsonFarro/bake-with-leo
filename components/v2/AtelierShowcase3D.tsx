@@ -151,8 +151,9 @@ export default function AtelierShowcase3D({
       rose: [],
     };
 
+    const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
     const loader = new GLTFLoader();
-    loader.load("/models/artisan-atelier.glb", (gltf) => {
+    loader.load(`${basePath}/models/artisan-atelier.glb`, (gltf) => {
       const model = gltf.scene;
       model.traverse((child) => {
         if ((child as THREE.Mesh).isMesh) {
@@ -188,7 +189,7 @@ export default function AtelierShowcase3D({
       }
     });
 
-    loader.load("/models/gallery-models.glb", (gltf) => {
+    loader.load(`${basePath}/models/gallery-models.glb`, (gltf) => {
       const gModel = gltf.scene;
       gModel.traverse((child) => {
         if ((child as THREE.Mesh).isMesh) {
