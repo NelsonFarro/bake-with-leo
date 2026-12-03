@@ -198,6 +198,7 @@ const CATEGORY_3D_MAP: Record<
 };
 
 export default function V2GalleryPage() {
+  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [activeCake, setActiveCake] = useState<CakeItem | null>(null);
 
@@ -299,7 +300,7 @@ export default function V2GalleryPage() {
               className="relative h-72 w-full overflow-hidden text-left"
             >
               <Image
-                src={cake.image}
+                src={`${basePath}${cake.image}`}
                 alt={cake.title}
                 fill
                 sizes="(max-width: 768px) 100vw, 33vw"
@@ -368,7 +369,7 @@ export default function V2GalleryPage() {
 
               <div className="relative h-72 md:h-full min-h-[280px]">
                 <Image
-                  src={activeCake.image}
+                  src={`${basePath}${activeCake.image}`}
                   alt={activeCake.title}
                   fill
                   sizes="50vw"

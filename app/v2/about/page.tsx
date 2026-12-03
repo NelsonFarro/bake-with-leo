@@ -49,6 +49,7 @@ const TIMELINE = [
 ];
 
 export default function V2AboutPage() {
+  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
   const craftRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: craftRef,
@@ -108,7 +109,7 @@ export default function V2AboutPage() {
         >
           <div className="relative h-[420px] sm:h-[520px] w-full [mask-image:radial-gradient(ellipse_at_center,black_64%,transparent_98%)]">
             <Image
-              src="/images/leo.jpeg"
+              src={`${basePath}/images/leo.jpeg`}
               alt="Leo in the bakery kitchen"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
